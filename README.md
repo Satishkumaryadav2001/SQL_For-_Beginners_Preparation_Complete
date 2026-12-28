@@ -1,5 +1,21 @@
 # SQL_For-_Beginners_Preparation_Complete
 
+                                                                                            SQL Commands
+
+**DDL(Data Definition Language)**      **DML(Data Manipulation Language)**       **DCL(Data Control Language)**    **TCL(Transaction Control Language)**      **Constraint**
+
+* Create                                    * Select                                   * Grant                          * Commit                                  * Primary key
+* Alter                                     * Insert                                   * Revoke                         * RollBack                                * Foreign key
+* Drop                                      * Update                                                                    * Savepoit                                * Check
+* Truncate                                  * Delete                                                                                                              * Unique
+* Rename                                                                                                                                                          * Default
+                                                                                                                                                                  * Not Null
+                                                                                                                                                                   
+
+
+                                                                                            
+
+
 ## Create tabel in SQL With Excution | Oracle Live
 
    
@@ -156,3 +172,7 @@ Name    Null?    Type
 ------- -------- ------------ 
 ROLL_NO NOT NULL VARCHAR2(20) 
 NAME             VARCHAR2(10) 
+
+
+
+
