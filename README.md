@@ -174,5 +174,37 @@ ROLL_NO NOT NULL VARCHAR2(20)
 NAME             VARCHAR2(10) 
 
 
+                                
+  **Difference between Alter and Update In SQL**
+
+  
+  **Alter**                                                                **Update**
+* DDL Command                                                              * DML Command
+* Structur Change                                                          * Data Change
+* Column Add                                                               * 
+* Column Delete
+* Data type change.
+* Column/Table name Change
+  
+   **Difference between Delete, Drop and Truncate In SQL**
+
+**Delete**                                                                **Drop**                                                                      **Truncate**
+
+* DML Command                                                           * DDL                                                                            *DDL
+* Table Delete( Row Delete)                                             * Drop Table(All schema /structure drop )                                        * Table Delete( Row Delete)
+  Ex.. Delete from table_name                                            Ex ..Drop table table_name;                                                      Ex .. Truncate table_name
+* Desc Table_name                                                       * Desc Table_name                                                                *  Desc Table_name
+   Ex ... Column show                                                         Ex ..Error ( Nothing (denger command) access DBA Database Admin)               Ex .. Column Show /Truncate No Show                   * Delete One Time One by One Row Delete..                                                                                                                 * Truncate One Time All Row Delete..
+* Rollback Working                                                                                                                                        * Roll back not Possible (log not create)
+* Slower                                                                                                                                                  * Faster
 
 
+  **Constraints IN SQL**
+  
+  * Unque
+  * Not Null
+  * Primary key = Unque + Not Null
+  * Check Constrants
+  * Foreign key
+  * Default
+    
