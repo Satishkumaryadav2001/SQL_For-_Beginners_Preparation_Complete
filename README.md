@@ -198,6 +198,13 @@ NAME             VARCHAR2(10)
 * Rollback Working                                                                                                                                        * Roll back not Possible (log not create)
 * Slower                                                                                                                                                  * Faster
 
+Exmple:                                                                   Example:                                                                                    Example
+
+DELETE FROM EMP_DEMO WHERE E_ID = 1;                                    DROP TABLE Emp_demo;
+SELECT * FROM EMP_DEMO                                                 SELECT * FROM EMP_DEMO                                                                       TRUNCATE TABLE Emp_demo;
+                                                                                                                                                                     SELECT * FROM EMP_DEMO;
+
+
 
   **Constraints IN SQL**
   
@@ -207,4 +214,33 @@ NAME             VARCHAR2(10)
   * Check Constrants
   * Foreign key
   * Default
+
+
+**SQL Queries and Subqueries**
+
+CREATE TABLE Emp_demo (
+    E_id INT,
+    E_name VARCHAR(30),
+    Dept VARCHAR(20),
+    Salary INT
+)
+
+
+INSERT INTO EMP_DEMO( E_ID,E_NAME,DEPT,SALARY)VALUES (1,'Ram','HR',1000),(2,'Amrit','MRKT',2000),(3,'Ravi','HR',3000),(4,'Nitin','MRKT',4000),(5,'Varun','IT',5000)
+5 rows inserted.
+
+Elapsed: 00:00:00.016
+
+
+  **Part 1**
+  Ques: Write a SQL Query to display maximum Salary from emp table
+  Ans:SELECT MAX(Salary) FROM EMP_DEMO;
+
+  Ques : Write a SQL Query to display Employe name who is taking maximum salary
+  Ans: SELECT E_NAME from EMP_DEMO WHERE SALARY=(SELECT MAX(SALARY)from EMP_DEMO);
+
+
+
+  **Part 2**
+
     
