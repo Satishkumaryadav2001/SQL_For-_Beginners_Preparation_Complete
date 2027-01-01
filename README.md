@@ -242,5 +242,45 @@ Elapsed: 00:00:00.016
 
 
   **Part 2**
+Ques: Write a SQL Query to display Second Highest Salary from emp_demo Table
+Ans :SELECT SALARY FROM EMP_DEMO WHERE SALARY <> (SELECT  MAX(SALARY) from EMP_DEMO); 
+                                  Or
+     SELECT SALARY FROM EMP_DEMO WHERE SALARY !=(SELECT  MAX(SALARY) from EMP_DEMO);  
+     
+Ans :SELECT MAX(SALARY) FROM EMP_DEMO WHERE SALARY <> (SELECT  MAX(SALARY) from EMP_DEMO); 
+                                  Or
+     SELECT MAX(SALARY) FROM EMP_DEMO WHERE SALARY !=(SELECT  MAX(SALARY) from EMP_DEMO); 
+ 
+Ques : Write a SQL Query to display employee name who is taking Second highest salary
+ANS  : SELECT E_NAME FROM EMP_DEMO WHERE SALARY IN (SELECT MAX(SALARY) FROM EMP_DEMO WHERE SALARY !=(SELECT  MAX(SALARY) from EMP_DEMO));
 
-    
+
+**PART 3**
+
+QUES: Write a query to display all the dept names along with no. of emps working in that ?. 
+Ans : SELECT DEPT FROM EMP_DEMO GROUP BY DEPT;
+                       or
+Ans   : SELECT DEPT,COUNT(*) FROM EMP_DEMO GROUP BY DEPT;
+Ans   : SELECT DEPT,COUNT(DEPT) FROM EMP_DEMO GROUP BY DEPT;
+
+**With Clause (Common Table Expression )**
+It is used to reuse result of subquery multiple times.
+Ques: 1st Highest Salary
+Ans:
+WITH t1 AS (
+    SELECT MAX(salary) AS x 
+    FROM emp_demo
+)
+SELECT * 
+FROM emp_demo 
+WHERE salary = (SELECT x FROM t1);
+
+Ques : 2nd Highest Salary
+
+Ans:SELECT E_ID FROM EMP_DEMO
+ WHERE SALARY=(SELECT MAX(SALARY) from EMP_DEMO
+ where SALARY <(SELECT MAX(SALARY) FROM EMP_DEMO)););
+
+
+**Part 4**
+
