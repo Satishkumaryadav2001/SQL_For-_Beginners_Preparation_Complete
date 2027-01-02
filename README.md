@@ -284,3 +284,11 @@ Ans:SELECT E_ID FROM EMP_DEMO
 
 **Part 4**
 
+
+Ques: Write a query to display all the dept names where no. of emps are less than 2
+Ans:  SELECT DEPT FROM EMP_DEMO GROUP BY DEPT HAVING COUNT(*) < 2
+
+Ques: Write a query to display all the dept names with E_Name where no. of emps are less than 2
+Ans : SELECT E_NAME from EMP_DEMO WHERE DEPT in (SELECT DEPT FROM EMP_DEMO GROUP BY DEPT HAVING COUNT(*) < 2)
+
+<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/b98175d9-e549-47af-8c26-87efe1e3e710" />
