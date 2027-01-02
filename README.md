@@ -316,3 +316,15 @@ Ques: Write a query to display all the dept names with E_Name where no. of emps 
 Ans : SELECT E_NAME from EMP_DEMO WHERE DEPT in (SELECT DEPT FROM EMP_DEMO GROUP BY DEPT HAVING COUNT(*) < 2)
 
 <img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/b98175d9-e549-47af-8c26-87efe1e3e710" />
+
+
+**Part 5**
+Ques: Write a query to display highest salary department wise and name of emp who is taking that salary.
+Ans: SELECT DEPT, MAX(SALARY) FROM EMP_DEMO GROUP BY DEPT;
+<img width="1920" height="1080" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/90b7f307-9daf-46e0-aa79-f51629ee8df6" />
+
+Ques : Write a query to display highest salary department wise and name of emp who is taking that salary.
+Ans: SELECT E_NAME from EMP_DEMO where SALARY in (SELECT MAX(SALARY) FROM EMP_DEMO GROUP BY DEPT);
+<img width="1920" height="1080" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/ccb300bc-04e0-4cb2-ae0f-96fd0d0e8188" />
+
+**Part 6**
